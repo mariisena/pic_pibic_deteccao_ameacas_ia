@@ -10,10 +10,10 @@ tags: [Tag 1, Tag 2]
 milestones: [M1, M2]
 ---
 
-*categories: `SCIENTIFIC`, `LITERATURE`, `METHODOLOGY`, `ARCHITECTURE`, `DATA`, `FEATURES`, `UEBA`, `ML`, `RISK`, `ALERTING`, `XAI`, `EXPERIMENT`, `EVALUATION`,| `ENGINEERING`, `DOCUMENTATION`, `MANAGEMENT`, `WRITING`*
+*categories: `SCIENTIFIC`, `LITERATURE`, `METHODOLOGY`, `ARCHITECTURE`, `DATA`, `FEATURES`, `UEBA`, `ML`, `RISK`, `ALERTING`, `XAI`, `EXPERIMENT`, `EVALUATION`, `ENGINEERING`, `DOCUMENTATION`, `MANAGEMENT`, `WRITING`*
 *status: `PLANNED`, `IN_PROGRESS`, `COMPLETED`, `BLOCKED`, `UNDER_REVIEW`, `DEFERRED`, `DISCARDED`*
 *evidence: `DOCUMENT`, `CODE`, `COMMIT`, `NOTEBOOK`, `DATASET`, `CONFIG`, `MODEL`, `METRIC`, `FIGURE`, `TABLE`, `LOG`, `REFERENCE`, `REPORT`*
-*tags: `research-design`, `research-question`, `hypothesis`,`literature-review`, `state-of-the-art`, `experimental-protocol`, `sliding-window`, `rolling-window`,`early-fusion`, `pipeline`, `risk-engine`, `lanl`, `cert-r4-2`, `preprocessing`, `feature-engineering`, `feature-selection`, `behavioral-profile`, `peer-group`, `behavioral-anomaly`, `isolation-forest`, `lstm-autoencoder`, `lof`, `xgboost`, `risk-trajectory`, `score-normalization`, `temporal-aggregation`, `early-detection`, `alert-prioritization`, `alert-budget`, `shap`, `local-explanation`, `explainability`, `baseline`, `ablation`, `sensitivity-analysis`, `lead-time`, `precision`, `recall`, `generalization`, `git`, `testing`, `infrastructure`,  `research-diary`, `technical-documentation`, `milestone`, `schedule`, `monthly-report`, `scientific-paper`, `scientific-report`*
+*tags: `research-design`, `research-question`, `hypothesis`, `literature-review`, `state-of-the-art`, `experimental-protocol`, `sliding-window`, `rolling-window`, `early-fusion`, `pipeline`, `risk-engine`, `lanl`, `cert-r4-2`, `preprocessing`, `feature-engineering`, `feature-selection`, `behavioral-profile`, `peer-group`, `behavioral-anomaly`, `isolation-forest`, `lstm-autoencoder`, `lof`, `xgboost`, `risk-trajectory`, `score-normalization`, `temporal-aggregation`, `early-detection`, `alert-prioritization`, `alert-budget`, `shap`, `local-explanation`, `explainability`, `baseline`, `ablation`, `sensitivity-analysis`, `lead-time`, `precision`, `recall`, `generalization`, `git`, `testing`, `infrastructure`, `research-diary`, `technical-documentation`, `milestone`, `schedule`, `monthly-report`, `scientific-paper`, `scientific-report`*
 
 # Diário de Pesquisa — DD/MM/AAAA
 
